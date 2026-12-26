@@ -1,0 +1,673 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الامتحان الإلكتروني: قضية تيران وصنافير — نموذج (د) 2025</title>
+<meta name="description" content="امتحان قضية تيران وصنافير، نموذج (د) 2025 — 50 سؤالاً (25 صواب وخطأ + 25 اختيار من متعدد) بتصحيح فوري وشرح لكل إجابة.">
+<meta name="theme-color" content="#0b0c0f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+
+html, body { margin: 0; background: #0b0c0f; }
+body { color: #f2f3f5; font-family: 'Cairo', -apple-system, 'Helvetica Neue', Arial, sans-serif; font-size: 16px; line-height: 1.7; }
+.page { max-width: 640px; margin: 0 auto; background: #0b0c0f; }
+
+
+
+html, body, #root { margin: 0; min-height: 100%; }
+body { background: #0b0c0f; }
+
+
+
+.ex-app {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 12px 12px 32px;
+    background: #0b0c0f;
+    font-family: 'Cairo', 'KMR Melange Grotesk', -apple-system, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.ex-app, .ex-app *, .ex-app *::before, .ex-app *::after { box-sizing: border-box; }
+
+/* header */
+.ex-head { border-radius: 18px; overflow: hidden; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45); }
+.ex-topbar {
+    margin: 0;
+    padding: 11px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: linear-gradient(180deg, #f9bc22 0%, #e89b05 100%);
+    color: #16334f;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+}
+.ex-topbar span[aria-hidden] { color: #fff4d0; font-size: 14px; }
+.ex-head-body {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    padding: 20px 16px 20px;
+    background: linear-gradient(180deg, #1a3d5d 0%, #16334f 100%);
+    text-align: center;
+}
+.ex-pill-row { position: relative; display: flex; align-items: center; justify-content: center; width: 100%; padding-inline: 46px; }
+.ex-menu {
+    position: absolute;
+    inset-inline-end: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 38px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 0;
+    border: 0;
+    border-radius: 9px;
+    background: transparent;
+    cursor: pointer;
+}
+.ex-menu span { display: block; width: 21px; height: 2.5px; border-radius: 2px; background: #ffffff; }
+.ex-menu:hover { background: rgba(255, 255, 255, 0.1); }
+.ex-menu:focus-visible { outline: 2px solid #8ec5ff; outline-offset: 2px; }
+.ex-title { margin: 0; color: #ffffff; font-size: 21px; line-height: 1.5; font-weight: 700; }
+.ex-pill {
+    margin: 0;
+    padding: 5px 20px;
+    border-radius: 999px;
+    background: #2c5f8d;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+}
+.ex-school { margin: 0; color: #a9c4dc; font-size: 13px; line-height: 1.6; }
+.ex-status { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 4px; }
+.ex-stat {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 9px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    background: #12293f;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+}
+.ex-stat-label { color: #c7d6e4; font-size: 14px; font-weight: 600; }
+.ex-stat.is-urgent { border-color: #ff6b6b; }
+.ex-stat.is-urgent .ex-stat-value { color: #ff6b6b; }
+.ex-clock { width: 19px; height: 19px; color: #f6b81c; flex: none; }
+
+.ex-primary {
+    width: 100%;
+    min-height: 52px;
+    padding: 12px 16px;
+    border: 0;
+    border-radius: 12px;
+    background: #1f6fd6;
+    color: #ffffff;
+    font: inherit;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.ex-primary:hover { background: #2b7fe6; }
+.ex-primary:focus-visible { outline: 2px solid #8ec5ff; outline-offset: 2px; }
+.ex-head-body .ex-primary { margin-top: 6px; }
+.ex-ghost {
+    min-height: 50px;
+    padding: 10px 20px;
+    border: 1px solid #3a3d42;
+    border-radius: 12px;
+    background: transparent;
+    color: #dfe3e8;
+    font: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+.ex-ghost:hover:not(:disabled) { border-color: #5a5e66; background: #1a1b1e; }
+.ex-ghost:disabled { opacity: 0.4; cursor: default; }
+.ex-ghost:focus-visible { outline: 2px solid #1f6fd6; outline-offset: 2px; }
+
+.ex-nav { display: flex; flex-wrap: wrap; gap: 10px; }
+.ex-nav > * { flex: 1 1 0; min-width: 0; }
+
+/* shared cards */
+.ex-note, .ex-panel, .ex-result {
+    padding: 16px;
+    border: 1px solid #2c2e33;
+    border-radius: 16px;
+    background: #1b1c1f;
+}
+.ex-note p { margin: 0 0 14px; color: #dfe3e8; font-size: 15.5px; line-height: 1.9; text-align: center; }
+
+.ex-section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px 14px;
+    padding: 14px 16px;
+    border: 1px solid #2c2e33;
+    border-inline-start: 4px solid #1f6fd6;
+    border-radius: 14px;
+    background: #17181b;
+}
+.ex-section-title { margin: 0; color: #ffffff; font-size: 16px; font-weight: 700; line-height: 1.6; }
+.ex-section-line { margin: 0; color: #9aa4ae; font-size: 13px; }
+
+/* question */
+.ex-card { padding: 16px 14px 18px; border: 1px solid #2f3136; border-radius: 16px; background: #1e1f22; }
+.ex-card-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.ex-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    flex: none;
+    border-radius: 50%;
+    background: #1d5f96;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+}
+.ex-kind { color: #9aa4ae; font-size: 14px; font-weight: 600; }
+.ex-question { margin: 0 0 16px; color: #f4f5f7; font-size: 17.5px; line-height: 1.95; font-weight: 600; text-align: center; }
+.ex-options { display: grid; gap: 10px; }
+.ex-options.is-tf { grid-template-columns: 1fr 1fr; }
+.ex-option {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 54px;
+    padding: 10px 14px;
+    border: 1px solid #3d4046;
+    border-radius: 12px;
+    background: #232427;
+    color: #e8eaed;
+    font: inherit;
+    font-size: 16.5px;
+    text-align: center;
+    cursor: pointer;
+}
+.ex-option:hover { border-color: #5a5e66; background: #282a2e; }
+.ex-option:focus-visible { outline: 2px solid #1f6fd6; outline-offset: 2px; }
+.ex-option.is-selected { border-color: #3f8fe8; background: rgba(31, 111, 214, 0.24); color: #ffffff; font-weight: 700; }
+.ex-letter {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 26px;
+    height: 26px;
+    flex: none;
+    border: 1px solid #4a4d54;
+    border-radius: 8px;
+    color: #c9ced6;
+    font-size: 14px;
+}
+.ex-option.is-selected .ex-letter { border-color: #3f8fe8; color: #ffffff; }
+
+/* navigation board */
+.ex-panel-title { margin: 0; color: #ffffff; font-size: 16px; font-weight: 700; }
+.ex-panel-hint { margin: 2px 0 12px; color: #9aa4ae; font-size: 13px; }
+.ex-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(42px, 1fr)); gap: 8px; }
+.ex-cell {
+    min-height: 44px;
+    padding: 0;
+    border: 1px solid #3a3d42;
+    border-radius: 10px;
+    background: #232427;
+    color: #c9ced6;
+    font: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+.ex-cell:hover { border-color: #5a5e66; }
+.ex-cell:focus-visible { outline: 2px solid #1f6fd6; outline-offset: 2px; }
+.ex-cell.is-done { border-color: #2f7fbd; background: #1d5f96; color: #ffffff; font-weight: 700; }
+.ex-cell.is-right { border-color: #2f9d66; background: #1f7a4d; color: #ffffff; font-weight: 700; }
+.ex-cell.is-wrong { border-color: #b33c3c; background: #8f2b2b; color: #ffffff; font-weight: 700; }
+.ex-legend { display: flex; flex-wrap: wrap; gap: 12px 16px; margin: 12px 0 0; padding: 0; list-style: none; color: #9aa4ae; font-size: 12.5px; }
+.ex-legend li { display: inline-flex; align-items: center; gap: 6px; }
+.ex-legend li::before { content: ''; width: 10px; height: 10px; border-radius: 3px; background: #3a3d42; }
+.ex-legend li.is-done::before { background: #1d5f96; }
+.ex-legend li.is-right::before { background: #1f7a4d; }
+.ex-legend li.is-wrong::before { background: #8f2b2b; }
+
+/* unanswered warning */
+.ex-warn { padding: 14px 16px; border: 1px solid #7a5a1e; border-radius: 16px; background: #33280f; }
+.ex-warn p { margin: 0 0 12px; color: #f3d9a5; font-size: 15px; line-height: 1.8; text-align: center; }
+
+/* result */
+.ex-result { display: flex; flex-direction: column; gap: 10px; text-align: center; }
+.ex-result-label { margin: 0; color: #9aa4ae; font-size: 14px; }
+.ex-result-score { margin: 0; color: #c7d6e4; font-size: 18px; font-weight: 600; }
+.ex-result-score b { color: #3ddc84; font-size: 46px; line-height: 1.2; }
+.ex-result-grade { margin: 0; color: #ffffff; font-size: 18px; font-weight: 700; }
+.ex-breakdown { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 6px 0 0; padding: 0; list-style: none; }
+.ex-breakdown li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 12px;
+    border: 1px solid #2c2e33;
+    border-radius: 10px;
+    background: #141517;
+    color: #9aa4ae;
+    font-size: 14px;
+}
+.ex-breakdown b { color: #ffffff; font-size: 15px; }
+
+/* review */
+.ex-review.is-right { border-inline-start: 4px solid #3ddc84; }
+.ex-review.is-wrong { border-inline-start: 4px solid #ff6b6b; }
+.ex-verdict { margin-inline-start: auto; padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+.ex-verdict.is-right { color: #3ddc84; background: rgba(61, 220, 132, 0.12); }
+.ex-verdict.is-wrong { color: #ff6b6b; background: rgba(255, 107, 107, 0.12); }
+.ex-answers { display: grid; gap: 8px; margin: 0; padding: 12px; border-radius: 12px; background: #141517; }
+.ex-answers div { display: flex; justify-content: space-between; gap: 12px; font-size: 15px; }
+.ex-answers dt { flex: none; color: #9aa4ae; }
+.ex-answers dd { margin: 0; color: #ffffff; font-weight: 700; text-align: end; }
+.ex-explain { margin: 12px 0 0; color: #b9c1c9; font-size: 15px; line-height: 1.9; }
+
+.is-green { color: #3ddc84; }
+.is-red { color: #ff6b6b; }
+
+/* footer */
+.ex-foot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 22px 16px 20px;
+    border-radius: 18px;
+    border-top: 3px solid #f0a51c;
+    background: linear-gradient(180deg, #1a3d5d 0%, #16334f 100%);
+    text-align: center;
+}
+.ex-foot-title { margin: 0; color: #ffffff; font-size: 16px; font-weight: 700; line-height: 1.7; }
+.ex-foot-school { margin: 0; color: #a9c4dc; font-size: 13px; }
+.ex-foot-pill {
+    margin: 8px 0 0;
+    padding: 8px 22px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #f9bc22 0%, #e89b05 100%);
+    color: #16334f;
+    font-size: 15px;
+    font-weight: 700;
+}
+.ex-foot-credit { margin: 4px 0 0; color: #a9c4dc; font-size: 13px; }
+
+@media (max-width: 400px) {
+    .ex-app { padding: 10px 10px 26px; gap: 12px; }
+    .ex-title { font-size: 19px; }
+    .ex-question { font-size: 16.5px; line-height: 1.9; }
+    .ex-option { font-size: 16px; }
+    .ex-stat { font-size: 16px; padding: 8px 13px; }
+    .ex-breakdown { grid-template-columns: 1fr; }
+}
+
+</style>
+</head>
+<body>
+<div class="page"><div class="ex-app" id="app"></div></div>
+<script>
+var QUESTIONS = [{"id": 1, "kind": "tf", "text": "تقع جزيرتا تيران وصنافير عند مدخل خليج العقبة.", "answer": true, "explanation": "صح — تقع الجزيرتان في مياه البحر الأحمر عند مدخل خليج العقبة، قرب ميناءي العقبة وإيلات."}, {"id": 2, "kind": "tf", "text": "تبعد جزيرة تيران عن جزيرة صنافير بنحو 15 كم.", "answer": false, "explanation": "خطأ — تبعد جزيرة تيران عن صنافير نحو 5 كم."}, {"id": 3, "kind": "tf", "text": "تبلغ مساحة جزيرة تيران نحو 80 كم².", "answer": true, "explanation": "صح — تبلغ مساحة جزيرة تيران نحو 80 كم²."}, {"id": 4, "kind": "tf", "text": "جزيرة تيران من جزر الشعاب المرجانية.", "answer": true, "explanation": "صح — الملزمة تصف جزيرة تيران بأنها من جزر الشعاب المرجانية."}, {"id": 5, "kind": "tf", "text": "تصنع جزيرتا تيران وصنافير ممرين ملاحيين فقط من وإلى خليج العقبة.", "answer": false, "explanation": "خطأ — تصنعان ثلاثة ممرات ملاحية من وإلى خليج العقبة، لا ممرين."}, {"id": 6, "kind": "tf", "text": "الممر الملاحي الواقع بين جزيرتي تيران وصنافير عمقه 16 متراً فقط.", "answer": true, "explanation": "صح — عمق هذا الممر 16 م فقط، وهو أقل الممرات الثلاثة عمقاً."}, {"id": 7, "kind": "tf", "text": "أعمق الممرات الملاحية هو الممر بين ساحل سيناء وجزيرة تيران، وعمقه 290 متراً.", "answer": true, "explanation": "صح — هذا الممر هو الأقرب إلى ساحل سيناء وأعمق الممرات الملاحية، وعمقه 290 م."}, {"id": 8, "kind": "tf", "text": "يبلغ عمق مياه خليج العقبة في منطقة جزيرة تيران نحو 2800 متر.", "answer": false, "explanation": "خطأ — يبلغ عمق المياه هناك نحو 1800 م."}, {"id": 9, "kind": "tf", "text": "توجد في مياه خليج العقبة حول جزيرة تيران أنواع نادرة من المخلوقات البحرية.", "answer": true, "explanation": "صح — الملزمة تذكر وجود أنواع نادرة من المخلوقات البحرية في هذه المياه."}, {"id": 10, "kind": "tf", "text": "تمركزت القوات المصرية في جزيرتي تيران وصنافير منذ عام 1950.", "answer": true, "explanation": "صح — تمركزت القوات المصرية في الجزيرتين منذ عام 1950."}, {"id": 11, "kind": "tf", "text": "نزلت القوات المصرية على جزيرتي تيران وصنافير وأغلقت مضيق تيران في عام 1956.", "answer": false, "explanation": "خطأ — كان ذلك في عام 1967، لا 1956."}, {"id": 12, "kind": "tf", "text": "كان نزول القوات المصرية على الجزيرتين وإغلاق مضيق تيران سبباً في حرب 1967.", "answer": true, "explanation": "صح — الملزمة تقول إن هذا كان سبب حرب 1967."}, {"id": 13, "kind": "tf", "text": "بقيت جزيرتا تيران وصنافير تحت السيطرة الإسرائيلية حتى عام 1982.", "answer": true, "explanation": "صح — خلال حرب 1967 سيطرت القوات الإسرائيلية على الجزيرتين وبقيتا تحت سيطرتها حتى عام 1982."}, {"id": 14, "kind": "tf", "text": "أعلنت السلطات المصرية الجزيرتين محمية طبيعية قبل استعادتهما من إسرائيل.", "answer": false, "explanation": "خطأ — أُعلنت الجزيرتان محمية طبيعية بعد أن أُعيدتا إلى مصر، وأصبحتا مقصداً للسياح."}, {"id": 15, "kind": "tf", "text": "صدر قرار الرئيس عبد الفتاح السيسي بأن الجزيرتين سعوديتان في 9 أبريل 2016.", "answer": true, "explanation": "صح — صدر القرار في 9 أبريل 2016."}, {"id": 16, "kind": "tf", "text": "قوبل قرار 2016 بإجماع شعبي دون أي معارضة.", "answer": false, "explanation": "خطأ — أشعل القرار حالة من الغضب الشعبي بين مؤيد ومعارض."}, {"id": 17, "kind": "tf", "text": "بعد حكم المحكمة الإدارية العليا بأن الجزيرتين خاضعتان للسيادة المصرية الكاملة، لجأت الحكومة إلى المحكمة الدستورية.", "answer": true, "explanation": "صح — هذا ما ذكرته الملزمة عن مسار النزاع القانوني بعد القرار."}, {"id": 18, "kind": "tf", "text": "وُقعت اتفاقية تعيين الحدود البحرية بين مصر والسعودية عام 2016.", "answer": true, "explanation": "صح — اتفاقية تعيين الحدود البحرية المصرية السعودية كانت في 2016."}, {"id": 19, "kind": "tf", "text": "في 28 مارس 1990 أرسل وزير الخارجية المصري الدكتور عصمت عبد المجيد رسالة إلى الأمير سعود الفيصل يقر فيها بسيادة السعودية على الجزيرتين.", "answer": true, "explanation": "صح — الرسالة أقرت بسيادة السعودية على الجزيرتين، وطلبت في الوقت نفسه استمرار الإدارة المصرية مؤقتاً."}, {"id": 20, "kind": "tf", "text": "طلبت مصر في رسالة 1990 تسليم إدارة الجزيرتين للسعودية على الفور.", "answer": false, "explanation": "خطأ — طلبت استمرار بقاء الجزيرتين تحت الإدارة المصرية لفترة مؤقتة حتى تستقر الأوضاع في المنطقة."}, {"id": 21, "kind": "tf", "text": "تقع جزيرة تيران عند مدخل خليج العقبة وهي أقرب إلى الساحل المصري.", "answer": true, "explanation": "صح — تقع عند مدخل خليج العقبة وهي أقرب إلى الساحل المصري."}, {"id": 22, "kind": "tf", "text": "تقع جزيرة تيران ضمن الصفيحة العربية التي يفصلها عن الصفيحة الأفريقية الوادي المتصدع الكبير الممتد من البحر الميت.", "answer": true, "explanation": "صح — الملزمة تذكر أن تيران ضمن الصفيحة العربية، ويفصلها عن الأفريقية الوادي المتصدع الكبير."}, {"id": 23, "kind": "tf", "text": "يصل عمق المياه حول جزيرة تيران في اتجاه الساحل السعودي إلى 30-40 متراً.", "answer": false, "explanation": "خطأ — يصل العمق في هذا الاتجاه إلى 10-20 متراً فقط."}, {"id": 24, "kind": "tf", "text": "يصل عمق المياه حول جزيرة تيران في اتجاه السواحل المصرية إلى نحو 200 متر.", "answer": true, "explanation": "صح — يصل العمق إلى نحو 200 م في اتجاه السواحل المصرية."}, {"id": 25, "kind": "tf", "text": "تبعد جزيرتا تيران وصنافير عن الساحل المصري نحو 6 كم من منتجع شرم الشيخ.", "answer": true, "explanation": "صح — تبعد الجزيرتان عن الساحل المصري بُعد 6 كم من منتجع شرم الشيخ."}, {"id": 26, "kind": "mcq", "text": "تقع جزيرتا تيران وصنافير عند مدخل:", "options": ["خليج السويس", "خليج العقبة", "البحر المتوسط"], "answer": 1, "explanation": "تقع الجزيرتان في مياه البحر الأحمر عند مدخل خليج العقبة."}, {"id": 27, "kind": "mcq", "text": "تبعد جزيرة تيران عن جزيرة صنافير بنحو:", "options": ["5 كم", "15 كم", "25 كم"], "answer": 0, "explanation": "تبعد جزيرة تيران عن صنافير نحو 5 كم."}, {"id": 28, "kind": "mcq", "text": "تبلغ مساحة جزيرة تيران نحو:", "options": ["8 كم²", "80 كم²", "180 كم²"], "answer": 1, "explanation": "تبلغ مساحة جزيرة تيران نحو 80 كم²."}, {"id": 29, "kind": "mcq", "text": "عدد الممرات الملاحية التي تصنعها جزيرتا تيران وصنافير من وإلى خليج العقبة:", "options": ["ممران", "ثلاثة", "أربعة"], "answer": 1, "explanation": "تصنعان ثلاثة ممرات: الأول بين ساحل سيناء وتيران، والثاني بينهما أيضاً، والثالث بين تيران وصنافير."}, {"id": 30, "kind": "mcq", "text": "أعمق الممرات الملاحية هو الممر بين ساحل سيناء وجزيرة تيران، ويبلغ عمقه:", "options": ["90 م", "190 م", "290 م"], "answer": 2, "explanation": "أعمق الممرات هو الأقرب إلى ساحل سيناء بين سيناء وتيران، وعمقه 290 م."}, {"id": 31, "kind": "mcq", "text": "عمق الممر الملاحي الواقع بين جزيرتي تيران وصنافير:", "options": ["16 م", "60 م", "160 م"], "answer": 0, "explanation": "عمق الممر بين تيران وصنافير 16 م فقط."}, {"id": 32, "kind": "mcq", "text": "يبلغ عمق مياه خليج العقبة في منطقة جزيرة تيران نحو:", "options": ["800 م", "1800 م", "2800 م"], "answer": 1, "explanation": "يبلغ العمق نحو 1800 م، وتوجد به أنواع نادرة من المخلوقات البحرية."}, {"id": 33, "kind": "mcq", "text": "تمركزت القوات المصرية في جزيرتي تيران وصنافير منذ عام:", "options": ["1936", "1950", "1967"], "answer": 1, "explanation": "تمركزت القوات المصرية في الجزيرتين منذ عام 1950."}, {"id": 34, "kind": "mcq", "text": "نزلت القوات المصرية على جزيرتي تيران وصنافير وأغلقت مضيق تيران في عام:", "options": ["1956", "1967", "1973"], "answer": 1, "explanation": "كان النزول وإغلاق المضيق في عام 1967، وكان سبباً في حرب 1967."}, {"id": 35, "kind": "mcq", "text": "بقيت جزيرتا تيران وصنافير تحت السيطرة الإسرائيلية حتى عام:", "options": ["1973", "1980", "1982"], "answer": 2, "explanation": "بقيت الجزيرتان تحت السيطرة الإسرائيلية حتى عام 1982."}, {"id": 36, "kind": "mcq", "text": "صدر قرار الرئيس عبد الفتاح السيسي بأن الجزيرتين سعوديتان في:", "options": ["9 أبريل 2016", "11 يونيو 2024", "28 مارس 1990"], "answer": 0, "explanation": "صدر القرار في 9 أبريل 2016."}, {"id": 37, "kind": "mcq", "text": "وُقعت اتفاقية تعيين الحدود البحرية بين مصر والسعودية عام:", "options": ["1990", "2016", "2018"], "answer": 1, "explanation": "اتفاقية تعيين الحدود البحرية بين البلدين كانت في 2016."}, {"id": 38, "kind": "mcq", "text": "بعد حكم المحكمة الإدارية العليا بأن الجزيرتين خاضعتان للسيادة المصرية الكاملة، لجأت الحكومة إلى:", "options": ["المحكمة الدستورية", "هيئة التحكيم الدولية في جنيف", "مجلس الأمن"], "answer": 0, "explanation": "لجأت الحكومة إلى المحكمة الدستورية للفصل في الخلاف بعد حكم المحكمة الإدارية العليا."}, {"id": 39, "kind": "mcq", "text": "تقع جزيرتا تيران وصنافير في مياه:", "options": ["البحر المتوسط", "البحر الأحمر", "خليج السويس"], "answer": 1, "explanation": "تقع الجزيرتان في مياه البحر الأحمر عند مدخل خليج العقبة."}, {"id": 40, "kind": "mcq", "text": "الميناءان الواقعان عند مدخل خليج العقبة:", "options": ["العقبة في الأردن وإيلات في إسرائيل", "السويس وبورسعيد", "جدة والعقبة"], "answer": 0, "explanation": "تقع الجزيرتان في مدخل خليج العقبة وميناءي العقبة في الأردن وإيلات في إسرائيل."}, {"id": 41, "kind": "mcq", "text": "موقع جزيرة تيران بالنسبة للساحل المصري:", "options": ["أقرب إلى الساحل المصري", "أقرب إلى الساحل السعودي", "في منتصف الخليج"], "answer": 0, "explanation": "تقع جزيرة تيران عند مدخل خليج العقبة وهي أقرب إلى الساحل المصري."}, {"id": 42, "kind": "mcq", "text": "تنتمي جزيرة تيران إلى الصفيحة:", "options": ["الأفريقية", "العربية", "الأوراسية"], "answer": 1, "explanation": "تقع تيران ضمن الصفيحة العربية."}, {"id": 43, "kind": "mcq", "text": "الذي يفصل الصفيحة العربية عن الصفيحة الأفريقية:", "options": ["نهر النيل", "الوادي المتصدع الكبير الممتد من البحر الميت", "خليج السويس"], "answer": 1, "explanation": "يفصلهما الوادي المتصدع الكبير الذي يمتد من البحر الميت."}, {"id": 44, "kind": "mcq", "text": "عمق المياه حول جزيرة تيران في اتجاه الساحل السعودي:", "options": ["10-20 م", "30-40 م", "200 م"], "answer": 0, "explanation": "يصل عمق المياه في اتجاه الساحل السعودي إلى 10-20 متراً."}, {"id": 45, "kind": "mcq", "text": "عمق المياه حول جزيرة تيران في اتجاه السواحل المصرية:", "options": ["10-20 م", "200 م", "1800 م"], "answer": 1, "explanation": "يصل عمق المياه في اتجاه السواحل المصرية إلى نحو 200 م."}, {"id": 46, "kind": "mcq", "text": "تبعد جزيرتا تيران وصنافير عن الساحل المصري بُعد ... من منتجع شرم الشيخ:", "options": ["6 كم", "16 كم", "26 كم"], "answer": 0, "explanation": "تبعد الجزيرتان عن الساحل المصري بُعد 6 كم من منتجع شرم الشيخ."}, {"id": 47, "kind": "mcq", "text": "أعلنت السلطات المصرية جزيرتي تيران وصنافير:", "options": ["محمية طبيعية", "منطقة صناعية", "ميناء تجارياً"], "answer": 0, "explanation": "أعلنتهما محمية طبيعية بعد استعادتهما، وأصبحتا مقصداً للسياح."}, {"id": 48, "kind": "mcq", "text": "في 28 مارس 1990 وجّه الدكتور عصمت عبد المجيد رسالته إلى:", "options": ["الأمير سعود الفيصل", "الملك فهد", "الرئيس حسني مبارك"], "answer": 0, "explanation": "وجّه رسالته إلى الأمير سعود الفيصل وزير الخارجية السعودية."}, {"id": 49, "kind": "mcq", "text": "أقرت الحكومة المصرية في رسالة 1990 بـ:", "options": ["سيادة السعودية على الجزيرتين مع طلب استمرار الإدارة المصرية مؤقتاً", "ملكية مصر الكاملة للجزيرتين", "شراء الجزيرتين من السعودية"], "answer": 0, "explanation": "أقرت بسيادة السعودية على الجزيرتين، وطلبت أن يستمر بقاؤهما تحت الإدارة المصرية لفترة مؤقتة حتى تستقر الأوضاع."}, {"id": 50, "kind": "mcq", "text": "جزيرة تيران من نوع جزر:", "options": ["الجزر البركانية", "جزر الشعاب المرجانية", "الجزر النيلية"], "answer": 1, "explanation": "تيران من جزر الشعاب المرجانية."}];
+(function () {
+    var TOTAL = QUESTIONS.length;
+    var EXAM_SECONDS = 2 * 60 * 60;
+    var SUPERVISOR = 'تحت إشراف: سيمبا وحمص';
+    var SCHOOL = 'جامعة الزقازيق • كلية الآداب • قسم الجغرافيا • الفرقة الرابعة';
+    var TITLE = 'الامتحان الإلكتروني: قضية تيران وصنافير';
+    var MODEL_BEFORE = 'نموذج (د)';
+    var MODEL_YEAR = '2025';
+    var NOTE = 'عند الانتهاء من الحل، اضغط على الزر لتصحيح الإجابات فوراً وعرض الشرح والنتيجة النهائية.';
+    var LETTERS = ['أ', 'ب', 'ج', 'د'];
+
+    var state = {
+        answers: {},
+        index: 0,
+        stage: 'exam',
+        remaining: EXAM_SECONDS,
+        boardOpen: false,
+        warn: false,
+        errorsOnly: false
+    };
+
+    var app = document.getElementById('app');
+
+    function answered(value) { return value !== undefined && value !== null; }
+    function isCorrect(q, value) { return answered(value) && value === q.answer; }
+    function answerLabel(q, value) {
+        if (!answered(value)) return 'لم تُجب';
+        if (q.kind === 'tf') return value ? 'صح' : 'خطأ';
+        return LETTERS[value] + '. ' + q.options[value];
+    }
+    function correctLabel(q) {
+        if (q.kind === 'tf') return q.answer ? 'صح' : 'خطأ';
+        return LETTERS[q.answer] + '. ' + q.options[q.answer];
+    }
+    function gradeWord(pct) {
+        if (pct >= 90) return 'ممتاز';
+        if (pct >= 80) return 'جيد جداً';
+        if (pct >= 65) return 'جيد';
+        if (pct >= 50) return 'مقبول';
+        return 'ضعيف، يحتاج مراجعة';
+    }
+    function clock(seconds) {
+        var total = Math.max(0, seconds);
+        var parts = [Math.floor(total / 3600), Math.floor((total % 3600) / 60), total % 60];
+        return parts.map(function (part) { return String(part).padStart(2, '0'); }).join(':');
+    }
+    function esc(text) {
+        return String(text).replace(/[&<>"]/g, function (ch) {
+            return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch];
+        });
+    }
+    function doneCount() { return Object.keys(state.answers).length; }
+    function correctCount() { return QUESTIONS.filter(function (q) { return isCorrect(q, state.answers[q.id]); }).length; }
+
+    function headerHTML() {
+        var done = doneCount();
+        var correct = correctCount();
+        var stat = state.stage === 'exam'
+            ? '<div class="ex-stat' + (state.remaining <= 60 ? ' is-urgent' : '') + '">' +
+                '<svg class="ex-clock" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"></circle><path d="M12 7.5V12l3.2 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>' +
+                '<span class="ex-stat-value" dir="ltr" id="timer">' + clock(state.remaining) + '</span>' +
+              '</div>'
+            : '<div class="ex-stat"><span class="ex-stat-label">النتيجة:</span><span class="ex-stat-value is-green"><bdi>' + correct + ' / ' + TOTAL + '</bdi></span></div>';
+        var action = state.stage === 'exam'
+            ? '<button type="button" class="ex-primary" data-action="finish">إنهاء الامتحان وتصحيح الإجابات</button>'
+            : '<button type="button" class="ex-primary" data-action="restart">إعادة الامتحان ومسح الإجابات</button>';
+        return '<div class="ex-head">' +
+            '<p class="ex-topbar"><span aria-hidden="true">★</span><span>' + SUPERVISOR + '</span><span aria-hidden="true">★</span></p>' +
+            '<div class="ex-head-body">' +
+                '<h1 class="ex-title">' + TITLE + '</h1>' +
+                '<div class="ex-pill-row">' +
+                    '<p class="ex-pill">' + MODEL_BEFORE + ' — <bdi>' + MODEL_YEAR + '</bdi></p>' +
+                    '<button type="button" class="ex-menu" data-action="toggle-board" aria-expanded="' + state.boardOpen + '" aria-label="لوحة التنقل بين الأسئلة"><span></span><span></span><span></span></button>' +
+                '</div>' +
+                '<p class="ex-school">' + SCHOOL + '</p>' +
+                '<div class="ex-status">' +
+                    '<div class="ex-stat"><span class="ex-stat-label">التقدم:</span><span class="ex-stat-value is-green" id="progress"><bdi>' + done + ' / ' + TOTAL + '</bdi></span></div>' +
+                    stat +
+                '</div>' +
+                action +
+            '</div>' +
+        '</div>';
+    }
+
+    function boardHTML() {
+        var cells = QUESTIONS.map(function (q, i) {
+            var mine = state.answers[q.id];
+            var cls = 'ex-cell';
+            if (state.stage === 'result') {
+                if (answered(mine)) cls += isCorrect(q, mine) ? ' is-right' : ' is-wrong';
+                else cls += ' is-todo';
+            } else {
+                cls += answered(mine) ? ' is-done' : ' is-todo';
+            }
+            return '<button type="button" class="' + cls + '" data-action="jump" data-i="' + i + '" aria-label="السؤال ' + (i + 1) + '">' + (i + 1) + '</button>';
+        }).join('');
+        return '<section class="ex-panel" aria-label="لوحة التنقل بين الأسئلة">' +
+            '<h2 class="ex-panel-title">لوحة التنقل بين الأسئلة</h2>' +
+            '<p class="ex-panel-hint">اختر رقم السؤال للانتقال إليه</p>' +
+            '<div class="ex-grid">' + cells + '</div>' +
+            '<ul class="ex-legend">' +
+                '<li class="is-done">تمت الإجابة</li>' +
+                '<li class="is-todo">غير مجاب</li>' +
+                '<li class="is-right">إجابة صحيحة</li>' +
+                '<li class="is-wrong">إجابة خاطئة</li>' +
+            '</ul>' +
+        '</section>';
+    }
+
+    function warnHTML() {
+        return '<div class="ex-warn">' +
+            '<p>فاضل ' + (TOTAL - doneCount()) + ' سؤال من غير إجابة. تقدر ترجع تحلهم، أو تصحح زي ما هي.</p>' +
+            '<div class="ex-nav">' +
+                '<button type="button" class="ex-primary" data-action="dismiss-warn">كمّل الأسئلة</button>' +
+                '<button type="button" class="ex-ghost" data-action="finish-force">صحح زي ما هي</button>' +
+            '</div>' +
+        '</div>';
+    }
+
+    function sectionHTML(title, count, line) {
+        return '<div class="ex-section">' +
+            '<h2 class="ex-section-title">' + title + ' (' + count + ' سؤالاً)</h2>' +
+            '<p class="ex-section-line">' + line + '</p>' +
+        '</div>';
+    }
+
+    function optionsHTML(q) {
+        var choices = q.kind === 'tf'
+            ? [{ key: 'true', label: 'صح' }, { key: 'false', label: 'خطأ' }]
+            : q.options.map(function (option, i) { return { key: String(i), label: option, letter: LETTERS[i] }; });
+        var mine = state.answers[q.id];
+        var buttons = choices.map(function (choice) {
+            var selected = answered(mine) && String(mine) === choice.key;
+            return '<button type="button" class="ex-option' + (selected ? ' is-selected' : '') + '" data-action="pick" data-id="' + q.id + '" data-value="' + choice.key + '" aria-pressed="' + selected + '">' +
+                (choice.letter ? '<span class="ex-letter">' + choice.letter + '</span>' : '') +
+                '<span class="ex-option-label">' + esc(choice.label) + '</span>' +
+            '</button>';
+        }).join('');
+        return '<div class="' + (q.kind === 'tf' ? 'ex-options is-tf' : 'ex-options') + '" role="group" aria-label="اختر إجابتك">' + buttons + '</div>';
+    }
+
+    function questionHTML(q, i) {
+        return '<article class="ex-card">' +
+            '<div class="ex-card-head">' +
+                '<span class="ex-badge">' + (i + 1) + '</span>' +
+                '<span class="ex-kind">' + (q.kind === 'tf' ? 'صواب / خطأ' : 'اختيار من متعدد') + '</span>' +
+            '</div>' +
+            '<p class="ex-question">' + esc(q.text) + '</p>' +
+            optionsHTML(q) +
+        '</article>';
+    }
+
+    function examHTML() {
+        var q = QUESTIONS[state.index];
+        var section = q.kind === 'tf' ? QUESTIONS.filter(function (x) { return x.kind === 'tf'; }) : QUESTIONS.filter(function (x) { return x.kind === 'mcq'; });
+        var pos = section.findIndex(function (x) { return x.id === q.id; }) + 1;
+        var title = q.kind === 'tf' ? 'القسم الأول: أسئلة الصواب والخطأ' : 'القسم الثاني: أسئلة الاختيار من متعدد';
+        var out = '';
+        if (state.index === 0) {
+            out += '<div class="ex-note"><p>' + NOTE + '</p><button type="button" class="ex-primary" data-action="finish">إنهاء الامتحان وتصحيح الإجابات</button></div>';
+        }
+        out += sectionHTML(title, section.length, 'السؤال ' + pos + ' من ' + section.length);
+        out += questionHTML(q, state.index);
+        out += '<div class="ex-nav">' +
+            '<button type="button" class="ex-ghost" data-action="prev"' + (state.index === 0 ? ' disabled' : '') + '>السابق</button>' +
+            (state.index === TOTAL - 1
+                ? '<button type="button" class="ex-primary" data-action="finish">إنهاء الامتحان وتصحيح الإجابات</button>'
+                : '<button type="button" class="ex-primary" data-action="next">التالي</button>') +
+        '</div>';
+        return out;
+    }
+
+    function reviewItemHTML(q, i) {
+        var mine = state.answers[q.id];
+        var ok = isCorrect(q, mine);
+        return '<article class="ex-card ex-review ' + (ok ? 'is-right' : 'is-wrong') + '">' +
+            '<div class="ex-card-head">' +
+                '<span class="ex-badge">' + (i + 1) + '</span>' +
+                '<span class="ex-kind">' + (q.kind === 'tf' ? 'صواب / خطأ' : 'اختيار من متعدد') + '</span>' +
+                '<span class="ex-verdict ' + (ok ? 'is-right' : 'is-wrong') + '">' + (ok ? 'صح' : answered(mine) ? 'خطأ' : 'لم تُجب') + '</span>' +
+            '</div>' +
+            '<p class="ex-question">' + esc(q.text) + '</p>' +
+            '<dl class="ex-answers">' +
+                '<div><dt>إجابتك</dt><dd class="' + (ok ? 'is-green' : 'is-red') + '">' + esc(answerLabel(q, mine)) + '</dd></div>' +
+                '<div><dt>الإجابة الصحيحة</dt><dd class="is-green">' + esc(correctLabel(q)) + '</dd></div>' +
+            '</dl>' +
+            '<p class="ex-explain">' + esc(q.explanation) + '</p>' +
+        '</article>';
+    }
+
+    function resultHTML() {
+        var correct = correctCount();
+        var wrong = QUESTIONS.filter(function (q) { return answered(state.answers[q.id]) && !isCorrect(q, state.answers[q.id]); }).length;
+        var skipped = TOTAL - correct - wrong;
+        var pct = Math.round((correct / TOTAL) * 100);
+        var tf = QUESTIONS.filter(function (q) { return q.kind === 'tf'; });
+        var mcq = QUESTIONS.filter(function (q) { return q.kind === 'mcq'; });
+        var tfCorrect = tf.filter(function (q) { return isCorrect(q, state.answers[q.id]); }).length;
+        var mcqCorrect = mcq.filter(function (q) { return isCorrect(q, state.answers[q.id]); }).length;
+        var shown = state.errorsOnly ? QUESTIONS.filter(function (q) { return !isCorrect(q, state.answers[q.id]); }) : QUESTIONS;
+        var out = '<div class="ex-result">' +
+            '<p class="ex-result-label">نتيجتك</p>' +
+            '<p class="ex-result-score"><b>' + correct + '</b> <span>من ' + TOTAL + '</span></p>' +
+            '<p class="ex-result-grade">' + pct + '% · ' + gradeWord(pct) + '</p>' +
+            '<ul class="ex-breakdown">' +
+                '<li><span>صحيح</span><b class="is-green">' + correct + '</b></li>' +
+                '<li><span>خطأ</span><b class="is-red">' + wrong + '</b></li>' +
+                '<li><span>لم تُجب</span><b>' + skipped + '</b></li>' +
+                '<li><span>الوقت</span><b dir="ltr">' + clock(EXAM_SECONDS - state.remaining) + '</b></li>' +
+            '</ul>' +
+            '<div class="ex-nav">' +
+                '<button type="button" class="ex-primary" data-action="restart">أعد الامتحان</button>' +
+                '<button type="button" class="ex-ghost" data-action="toggle-errors">' + (state.errorsOnly ? 'اعرض كل الأسئلة' : 'اعرض الأخطاء فقط') + '</button>' +
+            '</div>' +
+        '</div>';
+
+        if (shown.length === 0) {
+            out += '<div class="ex-note"><p>مفيش أخطاء. كل الإجابات صح.</p></div>';
+            return out;
+        }
+        var shownTf = shown.filter(function (q) { return q.kind === 'tf'; });
+        var shownMcq = shown.filter(function (q) { return q.kind === 'mcq'; });
+        if (shownTf.length) {
+            out += sectionHTML('القسم الأول: أسئلة الصواب والخطأ', tf.length, tfCorrect + ' صح من ' + tf.length);
+            out += shownTf.map(function (q) { return reviewItemHTML(q, QUESTIONS.indexOf(q)); }).join('');
+        }
+        if (shownMcq.length) {
+            out += sectionHTML('القسم الثاني: أسئلة الاختيار من متعدد', mcq.length, mcqCorrect + ' صح من ' + mcq.length);
+            out += shownMcq.map(function (q) { return reviewItemHTML(q, QUESTIONS.indexOf(q)); }).join('');
+        }
+        return out;
+    }
+
+    function footerHTML() {
+        return '<footer class="ex-foot">' +
+            '<p class="ex-foot-title">الامتحان الإلكتروني: قضية تيران وصنافير — نموذج (د) 2025</p>' +
+            '<p class="ex-foot-school">' + SCHOOL + '</p>' +
+            '<p class="ex-foot-pill"><span aria-hidden="true">★</span> ' + SUPERVISOR + '</p>' +
+        '</footer>';
+    }
+
+    function render() {
+        var html = headerHTML();
+        if (state.boardOpen) html += boardHTML();
+        if (state.warn) html += warnHTML();
+        html += state.stage === 'exam' ? examHTML() : resultHTML();
+        html += footerHTML();
+        app.innerHTML = html;
+    }
+
+    function updateAnswerView(q) {
+        var card = app.querySelector('.ex-card');
+        if (!card) return;
+        var mine = state.answers[q.id];
+        Array.prototype.forEach.call(card.querySelectorAll('.ex-option'), function (button) {
+            var selected = answered(mine) && button.getAttribute('data-value') === String(mine);
+            button.classList.toggle('is-selected', selected);
+            button.setAttribute('aria-pressed', String(selected));
+        });
+        var progress = document.getElementById('progress');
+        if (progress) progress.innerHTML = '<bdi>' + doneCount() + ' / ' + TOTAL + '</bdi>';
+        if (state.boardOpen) {
+            var cell = app.querySelector('.ex-cell[data-i="' + state.index + '"]');
+            if (cell) { cell.classList.remove('is-todo'); cell.classList.add('is-done'); }
+        }
+    }
+
+    function scrollTop() { window.scrollTo(0, 0); }
+
+    function finish(force) {
+        if (state.stage !== 'exam') return;
+        if (!force && TOTAL - doneCount() > 0) { state.warn = true; render(); return; }
+        state.warn = false;
+        state.boardOpen = false;
+        state.stage = 'result';
+        state.errorsOnly = false;
+        render();
+        scrollTop();
+    }
+
+    function restart() {
+        state.answers = {};
+        state.index = 0;
+        state.stage = 'exam';
+        state.remaining = EXAM_SECONDS;
+        state.boardOpen = false;
+        state.warn = false;
+        state.errorsOnly = false;
+        render();
+        scrollTop();
+    }
+
+    app.addEventListener('click', function (event) {
+        var target = event.target.closest('[data-action]');
+        if (!target) return;
+        var action = target.getAttribute('data-action');
+        if (action === 'toggle-board') { state.boardOpen = !state.boardOpen; render(); return; }
+        if (action === 'jump') {
+            state.index = Number(target.getAttribute('data-i'));
+            state.boardOpen = false;
+            state.warn = false;
+            render();
+            scrollTop();
+            return;
+        }
+        if (action === 'finish') { finish(false); return; }
+        if (action === 'finish-force') { finish(true); return; }
+        if (action === 'dismiss-warn') { state.warn = false; render(); return; }
+        if (action === 'restart') { restart(); return; }
+        if (action === 'toggle-errors') { state.errorsOnly = !state.errorsOnly; render(); return; }
+        if (action === 'prev') { if (state.index > 0) { state.index -= 1; render(); scrollTop(); } return; }
+        if (action === 'next') { if (state.index < TOTAL - 1) { state.index += 1; render(); scrollTop(); } return; }
+        if (action === 'pick') {
+            var id = Number(target.getAttribute('data-id'));
+            var raw = target.getAttribute('data-value');
+            var q = QUESTIONS.filter(function (item) { return item.id === id; })[0];
+            state.answers[id] = q.kind === 'tf' ? raw === 'true' : Number(raw);
+            updateAnswerView(q);
+            return;
+        }
+    });
+
+    setInterval(function () {
+        if (state.stage !== 'exam') return;
+        if (state.remaining > 0) {
+            state.remaining -= 1;
+            var timer = document.getElementById('timer');
+            if (timer) timer.textContent = clock(state.remaining);
+            if (state.remaining <= 60) {
+                var pill = timer ? timer.parentNode : null;
+                if (pill) pill.classList.add('is-urgent');
+            }
+            if (state.remaining === 0) finish(true);
+        }
+    }, 1000);
+
+    render();
+})();
+
+</script>
+</body>
+</html>
+
